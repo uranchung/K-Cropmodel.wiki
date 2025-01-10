@@ -1,10 +1,12 @@
 Welcome to the K-Cropmodel wiki!
 
-**## 생물계절(phenology)**은 생물체, 특히 식물과 동물이 계절의 변화에 따라 반복적으로 나타내는 생물학적 현상을 연구이다. 
+**생물계절(phenology)**은 생물체, 특히 식물과 동물이 계절의 변화에 따라 반복적으로 나타내는 생물학적 현상을 연구이다. 
 식물의 생물계절은 계절 변화와 관련된 식물의 생장, 발달, 생식 등 주요 생리적 변화가 언제 발생하는지를 탐구한다.
 
+## 생물계절은 자연계의 시간적 리듬을 이해하는 데 중요한 도구로, 인간 활동과 환경 변화의 영향을 평가하는 데 핵심적인 역할을 함
+
 ### 주요 생물계절 현상
-식물에서 관찰되는 주요 생물계절적 현상은 :
+식물에서 관찰되는 주요 생물계절적 현상은:
 1.**발아**: 씨앗이 발아하여 싹이 트는 시기. 주로 온도와 수분 조건에 따라 결정된다.
 2.**잎 피기**: 식물의 잎이 트기 시작하는 시기로, 봄철 온도 상승과 낮의 길이에 영향을 받는다.
 3.**꽃 피기**: 꽃이 개화하는 시기로, 종에 따라 온도, 일조량, 습도 등이 중요한 요인이 된다.
@@ -23,13 +25,15 @@ Welcome to the K-Cropmodel wiki!
 •**위성 및 원격 탐사**: 대규모 지역의 식물 생물계절 패턴을 분석한다.
 •**모델링**: 기후 데이터를 기반으로 생물계절 변화를 예측한다.
 
-**생물계절은 자연계의 시간적 리듬을 이해하는 데 중요한 도구로, 인간 활동과 환경 변화의 영향을 평가하는 데 핵심적인 역할을 함**
+
+***
 
 **Phenology** studies periodic biological phenomena in living organisms, particularly plants and animals, relating to seasonal changes. In plants, phenology explores the timing of key physiological events such as growth, development, and reproduction in response to environmental cues.
 
 ### **Key Phenological Events in Plants**
 
 Major phenological events observed in plants include:
+
 **1. Germination**: The process of seeds sprouting and producing seedlings, primarily influenced by temperature and moisture conditions.
 **2. Leafing**: The emergence of new leaves, typically occurring in spring as temperatures rise and daylight increases.
 **3. Flowering**: The blooming of flowers, which depends on factors such as temperature, light exposure, and humidity.
