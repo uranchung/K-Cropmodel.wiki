@@ -1,6 +1,6 @@
 Welcome to the K-Cropmodel wiki!
 
-## 생물계절은 자연계의 시간적 리듬을 이해하는 데 중요한 도구로, 인간 활동과 환경 변화의 영향을 평가하는 데 핵심적인 역할을 함
+# 생물계절은 자연계의 시간적 리듬을 이해하는 데 중요한 도구로, 인간 활동과 환경 변화의 영향을 평가하는 데 핵심적인 역할을 함
 
 **생물계절(phenology)**은 생물체, 특히 식물과 동물이 계절의 변화에 따라 반복적으로 나타내는 생물학적 현상을 연구이다. 
 식물의 생물계절은 계절 변화와 관련된 식물의 생장, 발달, 생식 등 주요 생리적 변화가 언제 발생하는지를 탐구한다.
@@ -27,6 +27,7 @@ Welcome to the K-Cropmodel wiki!
 
 
 ***
+# Phenology serves as an essential tool for understanding the temporal rhythms of nature and assessing the impact of human activities and environmental changes.
 
 **Phenology** studies periodic biological phenomena in living organisms, particularly plants and animals, relating to seasonal changes. In plants, phenology explores the timing of key physiological events such as growth, development, and reproduction in response to environmental cues.
 
@@ -51,5 +52,3 @@ Major phenological events observed in plants include:
 •Field Observations: Long-term records of phenological changes through direct observation.
 •Satellite and Remote Sensing: Large-scale analysis of phenological patterns over wide geographical areas.
 •Modeling: Predicting phenological changes based on climate data and trends.
-
-Phenology serves as an essential tool for understanding the temporal rhythms of nature and assessing the impact of human activities and environmental changes.
